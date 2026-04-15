@@ -76,8 +76,8 @@ def save_config():
 def create_inline_keyboard():
     """Create consistent inline keyboard for all messages"""
     markup = types.InlineKeyboardMarkup()
-    markup.add(types.InlineKeyboardButton("❤️ Join Our Channel", url="https://t.me/DANGER_BOY_OP1"))
-    markup.add(types.InlineKeyboardButton("👤 Contact Owner", url="https://t.me/DANGER_BOY_OP"))
+    markup.add(types.InlineKeyboardButton("❤️ Join Our Channel", url="https://t.me/WEBBOT_LAB"))
+    markup.add(types.InlineKeyboardButton("👤 Contact Owner", url="https://t.me/WEBBOT_LAB"))
     return markup
 
 def get_price_list():
